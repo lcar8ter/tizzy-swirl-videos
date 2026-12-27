@@ -20,6 +20,7 @@
   "release": "2026-12-28",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-50-christmas-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-50-thumbnail.jpg",
+  "user_ok": true,
   "approved": false
  },
  {
@@ -40,6 +41,7 @@
   "release": "2026-12-29",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/short-50-reindeer-v2.mp4",
   "thumb": null,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -61,6 +63,7 @@
   "release": "2026-12-31",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-43-new-year-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-43-thumbnail.jpg",
+  "user_ok": true,
   "approved": false
  },
  {
@@ -81,6 +84,7 @@
   "release": "2027-01-01",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/short-43-fireworks-v2.mp4",
   "thumb": null,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -104,6 +108,7 @@
   "release": "2027-01-05",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-03-counting-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-03-thumbnail.jpg",
+  "user_ok": true,
   "approved": false
  },
  {
@@ -127,6 +132,7 @@
   "release": "2027-01-08",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-04-farm-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-04-thumbnail.jpg",
+  "user_ok": true,
   "approved": false
  },
  {
@@ -147,6 +153,7 @@
   "release": "2027-01-10",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/short-04-cow-v2.mp4",
   "thumb": null,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -167,6 +174,7 @@
   "release": "2027-01-17",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/short-09-train-v2.mp4",
   "thumb": null,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -190,6 +198,7 @@
   "release": "2027-01-19",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-06-fruit-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-06-thumbnail.jpg",
+  "user_ok": true,
   "approved": false
  },
  {
@@ -213,6 +222,7 @@
   "release": "2027-01-30",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-09-vehicles-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-09-thumbnail.jpg",
+  "user_ok": true,
   "approved": false
  },
  {
@@ -233,6 +243,7 @@
   "release": "2027-01-31",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/short-06-orange-v2.mp4",
   "thumb": null,
+  "user_ok": true,
   "approved": false
  }
 ]
