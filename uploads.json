@@ -84,6 +84,29 @@
   "approved": true
  },
  {
+  "n": 3,
+  "title": "Count to 5 with Tizzy! 🔢 Counting Song for Kids | Learn Numbers 1-5 | Ep. 6",
+  "file": "episode-03-counting",
+  "description": "Tizzy Swirl, Episode 6\n\nFive little sprinkles are playing hide and seek! Help Tizzy Swirl find them and count from 1 to 5. Clap, jump, stomp and wave along to an original counting song for toddlers and preschoolers.\n\nChapters\n0:00 It's Tizzy Time!\n0:05 Hello, friend!\n0:16 One sprinkle\n0:32 Two sprinkles\n0:48 Three sprinkles\n1:04 Four sprinkles\n1:23 Five sprinkles\n1:43 Counting song\n2:46 Remember together\n\nGrown-ups: pause at the question marks and let your child answer first.\n\nOriginal characters, song and animation.\n\n#CountingSong #LearnToCount #ToddlerLearning",
+  "tags": [
+   "counting song for kids",
+   "learn to count",
+   "count to 5",
+   "numbers for toddlers",
+   "numbers 1 to 5",
+   "preschool math",
+   "hide and seek for kids",
+   "action song for kids",
+   "Tizzy Swirl"
+  ],
+  "episode": 6,
+  "doc": "ep03",
+  "release": "2027-01-05",
+  "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-03-counting-v2.mp4",
+  "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-03-thumbnail.jpg",
+  "approved": true
+ },
+ {
   "n": 4,
   "title": "Wake Up, Farm! 🐮🐷 Farm Animal Sounds for Kids | Sing with Tizzy Swirl | Ep. 7",
   "file": "episode-04-farm",
