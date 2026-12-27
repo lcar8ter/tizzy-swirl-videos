@@ -15,28 +15,65 @@
    "winter songs for kids",
    "Tizzy Swirl"
   ],
+  "doc": "ep50",
+  "release": "2026-12-28",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-50-christmas.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-50-thumbnail.jpg"
  },
  {
-  "n": 2,
-  "title": "Guess the Pets! 🐱🐶 Animal Sounds for Kids | Sing & Learn with Tizzy Swirl",
-  "file": "episode-02-pets",
-  "description": "Who says meow? Tizzy's pet friends are hiding, and she needs your help to find them! Listen to each sound, guess the animal, then stretch, wiggle, hop and swim along. A gentle, original animal sounds song for toddlers and preschoolers.\n\nChapters\n0:00 It's Tizzy Time!\n0:05 Where are my friends?\n0:17 Find the cat\n0:35 Find the dog\n0:51 Find the bunny\n1:08 Find the fish\n1:29 Animal sounds song\n2:36 We found everyone!\n\nGrown-ups: pause at the question marks and let your child guess first.\n\nOriginal characters, song and animation.\n\n#AnimalSounds #KidsSongs #ToddlerLearning",
+  "n": "short50",
+  "title": "Who Has Antlers? 🦌 Reindeer Christmas Song #Shorts",
+  "file": "short-50-reindeer",
+  "description": "Guess it, then sing it with Tizzy Swirl!\n\nThis is a little piece of our full video \"Merry Christmas, Friends! 🎄⛄ Christmas Song for Kids\". You can find it on the Tizzy Swirl channel.\n\nOriginal characters, song and animation.\n\n#Shorts #KidsSongs #ToddlerLearning",
   "tags": [
-   "animal sounds for kids",
-   "pets for kids",
-   "guess the animal",
-   "cat dog bunny fish",
-   "animal song for toddlers",
-   "learn animals",
-   "preschool learning video",
-   "action song for kids",
+   "reindeer christmas song",
    "kids songs",
+   "toddler songs",
+   "guessing game for kids",
    "Tizzy Swirl"
   ],
-  "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-02-pets.mp4",
-  "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-02-thumbnail.jpg"
+  "full": "ep50",
+  "doc": "short50",
+  "release": "2026-12-29",
+  "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/short-50-reindeer.mp4",
+  "thumb": null
+ },
+ {
+  "n": 43,
+  "title": "Happy New Year! 🎉 Countdown Song for Kids | Tizzy Swirl",
+  "file": "episode-43-new-year",
+  "description": "Get ready for the party! Find the party hat, horn, clock and fireworks, then count down from five together. An original New Year song for toddlers and preschoolers.\n\nChapters\n0:00 It's Tizzy Time!\n0:05 Hello, friend!\n0:14 The party hat\n0:29 The party horn\n0:44 The clock\n0:59 The fireworks\n1:16 New Year song\n2:01 Remember together\n\nGrown-ups: pause at the question marks and let your child answer first.\n\nOriginal characters, song and animation.\n\n#HappyNewYear #CountdownForKids #KidsSongs",
+  "tags": [
+   "new year song for kids",
+   "happy new year song",
+   "countdown for kids",
+   "new years eve for kids",
+   "preschool new year",
+   "toddler songs",
+   "Tizzy Swirl"
+  ],
+  "doc": "ep43",
+  "release": "2026-12-31",
+  "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-43-new-year.mp4",
+  "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-43-thumbnail.jpg"
+ },
+ {
+  "n": "short43",
+  "title": "What Sparkles in the Sky? 🎆 Happy New Year Song #Shorts",
+  "file": "short-43-fireworks",
+  "description": "Guess it, then sing it with Tizzy Swirl!\n\nThis is a little piece of our full video \"Happy New Year! 🎉 Countdown Song for Kids\". You can find it on the Tizzy Swirl channel.\n\nOriginal characters, song and animation.\n\n#Shorts #KidsSongs #ToddlerLearning",
+  "tags": [
+   "new year song for kids",
+   "kids songs",
+   "toddler songs",
+   "guessing game for kids",
+   "Tizzy Swirl"
+  ],
+  "full": "ep43",
+  "doc": "short43",
+  "release": "2027-01-01",
+  "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/short-43-fireworks.mp4",
+  "thumb": null
  },
  {
   "n": 3,
@@ -54,6 +91,8 @@
    "action song for kids",
    "Tizzy Swirl"
   ],
+  "doc": "ep03",
+  "release": "2027-01-09",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-03-counting.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-03-thumbnail.jpg"
  },
@@ -73,6 +112,8 @@
    "action song for kids",
    "Tizzy Swirl"
   ],
+  "doc": "ep04",
+  "release": "2027-01-12",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-04-farm.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-04-thumbnail.jpg"
  },
@@ -92,6 +133,8 @@
    "kids learning video",
    "Tizzy Swirl"
   ],
+  "doc": "ep05",
+  "release": "2027-01-16",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-05-shapes.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-05-thumbnail.jpg"
  },
@@ -111,6 +154,8 @@
    "preschool songs",
    "Tizzy Swirl"
   ],
+  "doc": "ep06",
+  "release": "2027-01-19",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-06-fruit.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-06-thumbnail.jpg"
  },
@@ -130,6 +175,8 @@
    "toddler feelings",
    "Tizzy Swirl"
   ],
+  "doc": "ep07",
+  "release": "2027-01-23",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-07-feelings.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-07-thumbnail.jpg"
  },
@@ -149,6 +196,8 @@
    "action song for kids",
    "Tizzy Swirl"
   ],
+  "doc": "ep08",
+  "release": "2027-01-26",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-08-body.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-08-thumbnail.jpg"
  },
@@ -168,6 +217,8 @@
    "kids songs",
    "Tizzy Swirl"
   ],
+  "doc": "ep09",
+  "release": "2027-01-30",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-09-vehicles.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-09-thumbnail.jpg"
  },
@@ -187,6 +238,8 @@
    "kids songs",
    "Tizzy Swirl"
   ],
+  "doc": "ep10",
+  "release": "2027-02-02",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-10-weather.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-10-thumbnail.jpg"
  },
@@ -206,6 +259,8 @@
    "toddler learning videos",
    "Tizzy Swirl"
   ],
+  "doc": "ep11",
+  "release": "2027-02-06",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-11-opposites.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-11-thumbnail.jpg"
  },
@@ -225,6 +280,8 @@
    "bath time for kids",
    "Tizzy Swirl"
   ],
+  "doc": "ep12",
+  "release": "2027-02-09",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-12-bedtime.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-12-thumbnail.jpg"
  }
