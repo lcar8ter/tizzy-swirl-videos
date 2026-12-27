@@ -38,7 +38,13 @@
    "Baby Animals Song 🐣🐶 Puppy, Kitten, Chick, Lamb",
    "Little Bugs Song 🐞🐝 Ladybug, Bee, Butterfly, Ant",
    "Jungle Safari! 🦁🐘 Jungle Animals Song for Kids",
-   "Dino Stomp! 🦕🦖 Dinosaur Song for Kids"
+   "Dino Stomp! 🦕🦖 Dinosaur Song for Kids",
+   "Who Says Moo? 🐮 Cow Song #Shorts",
+   "Who Has Eight Arms? 🐙 Octopus Song #Shorts",
+   "Who Says Roar? 🦁 Lion Song #Shorts",
+   "Three Horns! 🦕 Guess the Dinosaur #Shorts",
+   "Big, Pretty Wings! 🦋 Butterfly Song #Shorts",
+   "Whose Mommy Is a Cat? 🐱 Kitten Song #Shorts"
   ]
  },
  {
@@ -51,7 +57,12 @@
    "Lucky Green Day! 🍀 St. Patrick's Day Song for Kids",
    "Easter Egg Hunt! 🐣🥚 Easter Song for Kids",
    "Happy Earth Day! 🌍🌳 Earth Day Song for Kids",
-   "I Love You, Mommy! 💐 Mother's Day Song for Kids"
+   "I Love You, Mommy! 💐 Mother's Day Song for Kids",
+   "Who Has Antlers? 🦌 Reindeer Christmas Song #Shorts",
+   "What Sparkles in the Sky? 🎆 Happy New Year Song #Shorts",
+   "Hop, Hop! 🐰 Valentine Bunny Song #Shorts",
+   "So Many Colors in the Sky! 🌈 Rainbow Song #Shorts",
+   "Drip, Drop! 💧 Save Water Song #Shorts"
   ]
  },
  {
@@ -65,7 +76,9 @@
    "Big Brother, Big Sister! 👶 New Baby Song for Kids",
    "Good Friends! 🤝 Friendship Song for Kids",
    "Magic Words Song 💛 Please, Thank You, Sorry",
-   "Good Choices! 👍 Right and Wrong for Kids"
+   "Good Choices! 👍 Right and Wrong for Kids",
+   "Who Lifts Me Up High? 👨‍👧 Daddy Song #Shorts",
+   "One Ball, Two Friends! ⚽ Sharing Song #Shorts"
   ]
  },
  {
@@ -81,7 +94,12 @@
    "Off to School! 🎒🚌 First Day of School Song for Kids",
    "I'm a Little Helper! 🧺 Helping at Home Song for Kids",
    "Bath Time! 🛁🦆 Splash Song for Kids",
-   "Sleepy Time with Tizzy 🌙 Bedtime Song for Kids"
+   "Sleepy Time with Tizzy 🌙 Bedtime Song for Kids",
+   "Quack! 🦆 Rubber Duck Bath Song #Shorts",
+   "Brush, Brush, Brush! 🪥 Toothbrush Song #Shorts",
+   "Slippery Soap! 🧼 Wash Your Hands Song #Shorts",
+   "Beep, Beep! 🚌 School Bus Song #Shorts",
+   "Toys All Over the Floor! 🧸 Clean Up Song #Shorts"
   ]
  },
  {
@@ -90,7 +108,9 @@
   "videos": [
    "Picnic Fruit! 🍎🍊 Fruit Song for Kids",
    "Garden Veggies! 🥕🥦 Vegetable Song for Kids",
-   "Eat a Rainbow! 🍓🥕🌽🥦 Healthy Eating Song for Kids"
+   "Eat a Rainbow! 🍓🥕🌽🥦 Healthy Eating Song for Kids",
+   "Round and Juicy! 🍊 Guess the Fruit #Shorts",
+   "Looks Like a Little Tree! 🥦 Broccoli Song #Shorts"
   ]
  },
  {
@@ -112,7 +132,9 @@
    "Days of the Week Song 📅 Sing Monday to Sunday with Tizzy Swirl",
    "The Four Seasons Song 🌸☀️🍂⛄ Spring, Summer, Fall, Winter",
    "Who Helps Us? 🚒🩺 Community Helpers Song for Kids",
-   "Blast Off to Space! 🚀🌙 Space Song for Kids"
+   "Blast Off to Space! 🚀🌙 Space Song for Kids",
+   "Choo Choo! 🚂 Guess the Sound: Train Song #Shorts",
+   "Up, Up, Whoosh! 🚀 Rocket Song #Shorts"
   ]
  },
  {
@@ -122,7 +144,8 @@
    "Freeze Dance! 🕺❄️ Dance and Stop Game Song for Kids",
    "Bubble Party! 🫧 Bubbles Song for Kids",
    "Music Band! 🥁🎺 Musical Instruments Song for Kids",
-   "Peekaboo Party! 🙈 Peekaboo Song for Babies and Toddlers"
+   "Peekaboo Party! 🙈 Peekaboo Song for Babies and Toddlers",
+   "Strum, Strum! 🎸 Guitar Song #Shorts"
   ]
  },
  {
@@ -135,6 +158,36 @@
    "Amusement Park Adventure! 🎡🎠 20 Minutes of Rides, Games & Songs",
    "Big Family Adventure! 👨‍👩‍👧‍👦❤️ 20 Minutes of Family Songs for Kids",
    "My Whole Day! ☀️🌙 20 Minutes of Daily Routine Songs for Kids"
+  ]
+ },
+ {
+  "title": "Tizzy Swirl Shorts ⚡ Quick Kids Songs",
+  "description": "Quick songs and guessing games with Tizzy Swirl, about 30 seconds each! Animals, colors, vehicles, holidays and everyday routines for toddlers and preschoolers.",
+  "videos": [
+   "Welcome to Tizzy Swirl! 🌈 Songs, Dancing & Learning for Kids #Shorts",
+   "Who Has Antlers? 🦌 Reindeer Christmas Song #Shorts",
+   "What Sparkles in the Sky? 🎆 Happy New Year Song #Shorts",
+   "Who Says Moo? 🐮 Cow Song #Shorts",
+   "Choo Choo! 🚂 Guess the Sound: Train Song #Shorts",
+   "Brush, Brush, Brush! 🪥 Toothbrush Song #Shorts",
+   "Round and Juicy! 🍊 Guess the Fruit #Shorts",
+   "Slippery Soap! 🧼 Wash Your Hands Song #Shorts",
+   "Hop, Hop! 🐰 Valentine Bunny Song #Shorts",
+   "Up, Up, Whoosh! 🚀 Rocket Song #Shorts",
+   "Quack! 🦆 Rubber Duck Bath Song #Shorts",
+   "Who Has Eight Arms? 🐙 Octopus Song #Shorts",
+   "Who Says Roar? 🦁 Lion Song #Shorts",
+   "Three Horns! 🦕 Guess the Dinosaur #Shorts",
+   "So Many Colors in the Sky! 🌈 Rainbow Song #Shorts",
+   "Strum, Strum! 🎸 Guitar Song #Shorts",
+   "Beep, Beep! 🚌 School Bus Song #Shorts",
+   "Big, Pretty Wings! 🦋 Butterfly Song #Shorts",
+   "Whose Mommy Is a Cat? 🐱 Kitten Song #Shorts",
+   "Drip, Drop! 💧 Save Water Song #Shorts",
+   "Toys All Over the Floor! 🧸 Clean Up Song #Shorts",
+   "Looks Like a Little Tree! 🥦 Broccoli Song #Shorts",
+   "Who Lifts Me Up High? 👨‍👧 Daddy Song #Shorts",
+   "One Ball, Two Friends! ⚽ Sharing Song #Shorts"
   ]
  }
 ]
