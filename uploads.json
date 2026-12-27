@@ -222,7 +222,7 @@
   "release": "2027-01-14",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-49-wash-your-hands-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-49-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -313,7 +313,7 @@
   "release": "2027-01-21",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-48-healthy-eating-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-48-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -426,7 +426,7 @@
   "release": "2027-01-28",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-45-helping-at-home-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-45-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -448,7 +448,7 @@
   "release": "2027-01-29",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-58-good-morning-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-58-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -539,7 +539,7 @@
   "release": "2027-02-04",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-47-going-to-school-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-47-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -606,7 +606,7 @@
   "release": "2027-02-07",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/short-49-soap-v2.mp4",
   "thumb": null,
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -982,7 +982,7 @@
   "release": "2027-03-20",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-23-ocean-animals-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-23-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -1003,7 +1003,7 @@
   "release": "2027-03-28",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/short-47-bus-v2.mp4",
   "thumb": null,
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -1024,7 +1024,7 @@
   "release": "2027-04-25",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/short-45-toys-v2.mp4",
   "thumb": null,
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  }
 ]
