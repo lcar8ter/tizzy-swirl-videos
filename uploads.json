@@ -334,6 +334,28 @@
   "approved": false
  },
  {
+  "n": "adv1",
+  "title": "Farm Day Adventure! 🚜🐴 22 Minutes of Farm Animals & Songs for Kids | Tizzy Swirl Ep. 13",
+  "file": "adventure-farm-day",
+  "description": "Tizzy Swirl, Episode 13\n\nCome along to the farm! Find a golden star in every place: wake up the animals, help with the farm jobs, meet the horse, goat and rooster, pick vegetables, spot little bugs, watch the weather, pack a picnic and play in the barn band.\n\nA long adventure with new songs and some favorites from our shorter videos.\n\nChapters\n0:00 It's Tizzy Time!\n0:05 Hello, friend!\n0:17 Farm animals\n2:38 Farm jobs\n5:09 Baby animals\n7:28 More farm friends\n9:51 Garden veggies\n12:13 Little bugs\n14:35 Weather\n16:44 Farm picnic\n19:14 Music band\n\nGrown-ups: pause any time and carry on later. Each chapter is its own little song.\n\nOriginal characters, songs and animation.\n\n#FarmSongs #KidsSongs #ToddlerLearning",
+  "tags": [
+   "farm animals for kids",
+   "farm song for kids",
+   "farm songs for toddlers",
+   "animal sounds for kids",
+   "20 minutes kids songs",
+   "preschool learning video",
+   "Tizzy Swirl"
+  ],
+  "episode": 13,
+  "doc": "adv1",
+  "release": "2027-01-13",
+  "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-farm-day-v2.mp4",
+  "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-farm-day-thumbnail.jpg",
+  "user_ok": false,
+  "approved": false
+ },
+ {
   "n": 49,
   "title": "Wash Your Hands! 🧼🫧 Handwashing Song for Kids | Tizzy Swirl Ep. 14",
   "file": "episode-49-wash-your-hands",
