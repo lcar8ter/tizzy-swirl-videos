@@ -1682,6 +1682,29 @@
   "approved": false
  },
  {
+  "n": "adv5",
+  "title": "Big Family Adventure! 👨‍👩‍👧‍👦❤️ 21 Minutes of Family Songs for Kids | Tizzy Swirl Ep. 62",
+  "file": "adventure-family-day",
+  "description": "Tizzy Swirl, Episode 62\n\nMeet Tizzy's whole family! Find a golden star for every kind thing: say thank you to Mommy and Daddy, help at home, play with a brother and sister, care for baby Dot, visit Grandma and Grandpa, be a good friend, make good choices and use kind words.\n\nA long adventure with new songs and some favorites from our shorter videos.\n\nChapters\n0:00 It's Tizzy Time!\n0:05 Hello, friend!\n0:17 My family\n2:56 Mom and Dad\n5:02 Helping at home\n7:21 Brothers and sisters\n9:27 Big brother, big sister\n11:56 Grandma and Grandpa\n14:16 Friendship\n16:29 Right and wrong\n18:37 Kind words\n\nGrown-ups: pause any time and carry on later. Each chapter is its own little song.\n\nOriginal characters, songs and animation.\n\n#FamilySongs #KidsSongs #ToddlerLearning",
+  "tags": [
+   "family song for kids",
+   "my family for preschoolers",
+   "brothers and sisters song",
+   "grandma and grandpa song",
+   "good choices for kids",
+   "friendship song for kids",
+   "20 minutes kids songs",
+   "Tizzy Swirl"
+  ],
+  "episode": 62,
+  "doc": "adv5",
+  "release": "2027-04-14",
+  "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-family-day-v2.mp4",
+  "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-family-day-thumbnail.jpg",
+  "user_ok": false,
+  "approved": false
+ },
+ {
   "n": 31,
   "title": "Blast Off to Space! 🚀🌙 Space Song for Kids | Rocket, Moon, Planet, Sun | Ep. 63",
   "file": "episode-31-space",
