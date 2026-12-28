@@ -171,7 +171,7 @@
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-50-christmas-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-50-thumbnail.jpg",
   "user_ok": true,
-  "approved": false
+  "approved": true
  },
  {
   "n": "short50",
@@ -692,7 +692,7 @@
   "release": "2027-02-03",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-big-city-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-big-city-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -1179,7 +1179,7 @@
   "release": "2027-03-03",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-school-day-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-school-day-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -1659,7 +1659,7 @@
   "release": "2027-04-07",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-amusement-park-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-amusement-park-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -1769,7 +1769,7 @@
   "release": "2027-04-14",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-family-day-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-family-day-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
