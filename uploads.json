@@ -673,6 +673,29 @@
   "approved": false
  },
  {
+  "n": "adv2",
+  "title": "Big City Adventure! 🏙️🚕 City Sights, Sounds & Smells for Kids | Tizzy Swirl Ep. 25",
+  "file": "adventure-big-city",
+  "description": "Tizzy Swirl, Episode 25\n\nLet's explore the big city with our eyes, our ears and our noses! Find ten golden stars: choose how to travel, see the tall tower and the bridge, meet the helpers, listen to the fire truck, the pigeon and the digger, build with shapes, sniff fresh bread and popcorn, share a snack, play in the city band and see the city lights at night. About 20 minutes of gentle songs and guessing games. Made for little learners, with a gentle pace and time to answer every question.\n\nA long adventure with new songs and some favorites from our shorter videos.\n\nChapters\n0:00 It's Tizzy Time!\n0:05 Hello, friend!\n0:16 Things that go\n2:35 City sights\n5:02 Helpers in town\n7:14 Cross the street\n9:44 City sounds\n12:17 Shapes\n14:46 City smells\n17:03 City snacks\n19:32 Music band\n21:39 City at night\n\nGrown-ups: pause any time and carry on later. Each chapter is its own little song.\n\nOriginal characters, songs and animation.\n\n#KidsLearning #KidsSongs #ToddlerLearning",
+  "tags": [
+   "big city for kids",
+   "city sounds for kids",
+   "five senses for kids",
+   "things that go for kids",
+   "community helpers for kids",
+   "20 minutes kids songs",
+   "preschool learning video",
+   "Tizzy Swirl"
+  ],
+  "episode": 25,
+  "doc": "adv2",
+  "release": "2027-02-03",
+  "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-big-city-v2.mp4",
+  "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-big-city-thumbnail.jpg",
+  "user_ok": false,
+  "approved": false
+ },
+ {
   "n": 47,
   "title": "Off to School! 🎒🚌 First Day of School Song for Kids | Tizzy Swirl Ep. 26",
   "file": "episode-47-going-to-school",
@@ -1615,6 +1638,28 @@
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-28-music-band-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-28-thumbnail.jpg",
   "user_ok": true,
+  "approved": false
+ },
+ {
+  "n": "adv4",
+  "title": "Amusement Park Adventure! 🎡🎠 21 Minutes of Rides, Games & Songs | Tizzy Swirl Ep. 58",
+  "file": "adventure-amusement-park",
+  "description": "Tizzy Swirl, Episode 58\n\nWelcome to the amusement park! Find a golden star at every stop: ride the carousel and Ferris wheel, guess the treats, freeze dance, play the park games, pop bubbles, dress up, splash, fly to space and decorate a giant cake.\n\nA long adventure with new songs and some favorites from our shorter videos.\n\nChapters\n0:00 It's Tizzy Time!\n0:05 Hello, friend!\n0:16 Fun rides\n2:30 Park treats\n5:00 Freeze dance\n7:03 Park games\n9:28 Bubble party\n11:43 Silly dress up\n13:55 Splash rides\n16:18 Space\n18:39 Patterns\n\nGrown-ups: pause any time and carry on later. Each chapter is its own little song.\n\nOriginal characters, songs and animation.\n\n#KidsSongs #KidsSongs #ToddlerLearning",
+  "tags": [
+   "amusement park for kids",
+   "carousel song for kids",
+   "freeze dance for kids",
+   "ferris wheel for kids",
+   "20 minutes kids songs",
+   "toddler songs",
+   "Tizzy Swirl"
+  ],
+  "episode": 58,
+  "doc": "adv4",
+  "release": "2027-04-07",
+  "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-amusement-park-v2.mp4",
+  "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-amusement-park-thumbnail.jpg",
+  "user_ok": false,
   "approved": false
  },
  {
