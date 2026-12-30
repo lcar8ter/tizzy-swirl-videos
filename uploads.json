@@ -2128,6 +2128,29 @@
   "approved": false
  },
  {
+  "n": "adv32",
+  "title": "Grow a Garden! 🌱🥕 12 Minutes of Gardening Songs for Kids | Tizzy Swirl Ep. 78",
+  "file": "adventure-grow-a-garden",
+  "description": "Tizzy Swirl, Episode 78\n\nPlant the seeds, meet the bee and the butterfly, pick the veggies, cook garden soup and give flowers to a friend. A gentle, muddy, happy day in the garden. Made for little learners, with a gentle pace and time to answer every question.\n\nA long adventure with new songs and some favorites from our shorter videos.\n\nChapters\n0:00 It's Tizzy Time!\n0:05 Hello, friend!\n0:14 Plant a garden\n2:27 Garden friends\n4:44 Pick our veggies\n7:01 Garden soup\n9:18 Flowers for a friend\n\nGrown-ups: pause any time and carry on later. Each chapter is its own little song.\n\nOriginal characters, songs and animation.\n\n#GardeningWithKids #SpringSongs #KidsSongs #ToddlerLearning",
+  "tags": [
+   "gardening for kids",
+   "garden songs for kids",
+   "how plants grow for kids",
+   "vegetable song for kids",
+   "butterfly song for kids",
+   "spring songs for kids",
+   "kids songs compilation",
+   "Tizzy Swirl"
+  ],
+  "episode": 78,
+  "doc": "adv32",
+  "release": "2027-04-24",
+  "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-grow-a-garden-v2.mp4",
+  "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-grow-a-garden-thumbnail.jpg",
+  "user_ok": false,
+  "approved": false
+ },
+ {
   "n": 33,
   "title": "Peekaboo Party! 🙈 Peekaboo Song for Babies and Toddlers | Tizzy Swirl Ep. 77",
   "file": "episode-33-peekaboo",
