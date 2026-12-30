@@ -217,8 +217,8 @@
   "release": "2026-12-30",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-monday-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-monday-thumbnail.jpg",
-  "user_ok": false,
-  "approved": false
+  "user_ok": true,
+  "approved": true
  },
  {
   "n": "adv16",
@@ -242,8 +242,8 @@
   "release": "2026-12-30",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-tuesday-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-tuesday-thumbnail.jpg",
-  "user_ok": false,
-  "approved": false
+  "user_ok": true,
+  "approved": true
  },
  {
   "n": "adv17",
@@ -267,8 +267,8 @@
   "release": "2026-12-30",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-wednesday-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-wednesday-thumbnail.jpg",
-  "user_ok": false,
-  "approved": false
+  "user_ok": true,
+  "approved": true
  },
  {
   "n": "adv18",
@@ -292,8 +292,8 @@
   "release": "2026-12-30",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-thursday-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-thursday-thumbnail.jpg",
-  "user_ok": false,
-  "approved": false
+  "user_ok": true,
+  "approved": true
  },
  {
   "n": "adv19",
@@ -317,8 +317,8 @@
   "release": "2026-12-30",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-friday-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-friday-thumbnail.jpg",
-  "user_ok": false,
-  "approved": false
+  "user_ok": true,
+  "approved": true
  },
  {
   "n": "adv20",
@@ -342,8 +342,8 @@
   "release": "2026-12-30",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-saturday-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-saturday-thumbnail.jpg",
-  "user_ok": false,
-  "approved": false
+  "user_ok": true,
+  "approved": true
  },
  {
   "n": "adv21",
@@ -367,8 +367,8 @@
   "release": "2026-12-30",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-sunday-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-sunday-thumbnail.jpg",
-  "user_ok": false,
-  "approved": false
+  "user_ok": true,
+  "approved": true
  },
  {
   "n": 43,
@@ -798,7 +798,7 @@
   "release": "2027-01-30",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-brave-check-up-day-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-brave-check-up-day-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -1313,7 +1313,7 @@
   "release": "2027-02-27",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-day-at-the-zoo-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-day-at-the-zoo-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -1641,7 +1641,7 @@
   "release": "2027-03-20",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-shopping-day-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-shopping-day-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -1751,7 +1751,7 @@
   "release": "2027-03-27",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-airplane-trip-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-airplane-trip-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -2147,7 +2147,7 @@
   "release": "2027-04-24",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-grow-a-garden-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-grow-a-garden-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -2364,7 +2364,7 @@
   "release": "2027-05-11",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-100-plant-a-garden-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-100-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -2586,7 +2586,7 @@
   "release": "2027-06-05",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-new-york-city-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-new-york-city-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -2848,7 +2848,7 @@
   "release": "2027-06-29",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-95-visit-the-dentist-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-95-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -2937,7 +2937,7 @@
   "release": "2027-07-10",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-philadelphia-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-philadelphia-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -3046,7 +3046,7 @@
   "release": "2027-07-24",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-sailing-adventure-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-sailing-adventure-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -3067,7 +3067,7 @@
   "release": "2027-07-25",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/short-95-big-chair-v2.mp4",
   "thumb": null,
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -3112,7 +3112,7 @@
   "release": "2027-07-30",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-94-sailing-boat-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-94-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -3133,7 +3133,7 @@
   "release": "2027-08-01",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/short-100-sprout-v2.mp4",
   "thumb": null,
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -3156,7 +3156,7 @@
   "release": "2027-08-03",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-83-farm-visit-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-83-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -3179,7 +3179,7 @@
   "release": "2027-08-07",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-camping-under-the-stars-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-camping-under-the-stars-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -3200,7 +3200,7 @@
   "release": "2027-08-08",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/short-83-alpaca-v2.mp4",
   "thumb": null,
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -3222,7 +3222,7 @@
   "release": "2027-08-10",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-84-snack-time-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-84-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -3244,7 +3244,7 @@
   "release": "2027-08-13",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-97-new-shoes-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-97-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -3265,7 +3265,7 @@
   "release": "2027-08-15",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/short-84-banana-v2.mp4",
   "thumb": null,
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -3287,7 +3287,7 @@
   "release": "2027-08-17",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-85-hiking-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-85-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -3309,7 +3309,7 @@
   "release": "2027-08-20",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-98-new-clothes-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-98-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -3330,7 +3330,7 @@
   "release": "2027-08-22",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/short-85-waterfall-v2.mp4",
   "thumb": null,
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -3353,7 +3353,7 @@
   "release": "2027-08-24",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-86-sightseeing-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-86-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -3375,7 +3375,7 @@
   "release": "2027-08-27",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-87-first-day-feelings-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-87-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -3398,7 +3398,7 @@
   "release": "2027-08-28",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-back-to-school-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-back-to-school-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -3419,7 +3419,7 @@
   "release": "2027-08-29",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/short-86-tour-bus-v2.mp4",
   "thumb": null,
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -3441,7 +3441,7 @@
   "release": "2027-08-31",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-88-school-tools-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-88-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -3463,7 +3463,7 @@
   "release": "2027-09-03",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-89-labor-day-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-89-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -3484,7 +3484,7 @@
   "release": "2027-09-05",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/short-88-eraser-v2.mp4",
   "thumb": null,
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -3506,7 +3506,7 @@
   "release": "2027-09-10",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-90-grandparents-day-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-90-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -3529,7 +3529,7 @@
   "release": "2027-09-11",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-big-hiking-trip-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-big-hiking-trip-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -3550,7 +3550,7 @@
   "release": "2027-09-12",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/short-90-grandma-v2.mp4",
   "thumb": null,
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -3573,7 +3573,7 @@
   "release": "2027-09-14",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-91-good-listening-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-91-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -3595,7 +3595,7 @@
   "release": "2027-09-17",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-92-apple-picking-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-92-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -3616,7 +3616,7 @@
   "release": "2027-09-19",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/short-92-basket-v2.mp4",
   "thumb": null,
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -3638,7 +3638,7 @@
   "release": "2027-09-21",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-96-eye-doctor-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-96-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -3683,7 +3683,7 @@
   "release": "2027-09-25",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-fall-farm-day-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/adventure-fall-farm-day-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -3770,7 +3770,7 @@
   "release": "2027-10-05",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-93-fall-hayride-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-93-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -3966,7 +3966,7 @@
   "release": "2027-11-26",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-99-toy-shop-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-99-thumbnail.jpg",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  }
 ]
