@@ -19,7 +19,7 @@
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-43-new-year-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/episode-43-thumbnail.jpg?v=2",
   "user_ok": true,
-  "approved": false
+  "approved": true
  },
  {
   "n": "short43",
@@ -40,7 +40,7 @@
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/short-43-fireworks-v2.mp4",
   "thumb": null,
   "user_ok": true,
-  "approved": false
+  "approved": true
  },
  {
   "n": "short00",
