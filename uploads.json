@@ -22,6 +22,27 @@
   "approved": false
  },
  {
+  "n": "short43",
+  "title": "Fireworks Song for Kids 🎆 Happy New Year #Shorts",
+  "file": "short-43-fireworks",
+  "description": "Tizzy Swirl Short 2, from Episode 4\n\nI go up, up, up, and sparkle in the sky! 🎆 What is it? Guess the answer, then sing and move along with Tizzy Swirl in this short new year song for toddlers and preschoolers.\n\n#Shorts #KidsSongs #ToddlerLearning\n\n🌟 What little ones learn\nIt's fireworks! Look at all the pretty colors!\n\n👏 Move and play along\nSparkle with your fingers!\n\n🎵 Lyrics\nSparkle, sparkle, party time!\nHappy, happy new year!\nFive, four, three, two, one!\nHappy new year, everyone!\nClap and cheer, and jump up high!\nSwirl, Tizzy, swirl!\n\nThis is a little piece of our full video \"New Year Countdown for Kids 🎉 5, 4, 3, 2, 1!\", on the Tizzy Swirl channel.\n\nMade for children about ages 2 to 5, at home or at preschool. Original characters, song and animation.\n\n🔔 Subscribe to Tizzy Swirl for new kids songs every week!",
+  "tags": [
+   "new year song for kids",
+   "kids songs",
+   "toddler songs",
+   "guessing game for kids",
+   "Tizzy Swirl"
+  ],
+  "full": "ep43b",
+  "short": 2,
+  "doc": "short43b",
+  "release": "2026-12-31",
+  "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/short-43-fireworks-v2.mp4",
+  "thumb": null,
+  "user_ok": true,
+  "approved": false
+ },
+ {
   "n": "short00",
   "doc": "short00",
   "title": "Welcome to Tizzy Swirl! 🌈 Songs, Dancing & Learning for Kids #Shorts",
@@ -416,28 +437,6 @@
   "approved": false
  },
  {
-  "n": "short43",
-  "title": "What Sparkles in the Sky? 🎆 Happy New Year Song #Shorts",
-  "file": "short-43-fireworks",
-  "description": "Tizzy Swirl Short 2, from Episode 4\n\nI go up, up, up, and sparkle in the sky! What is it? Guess the answer, then sing and move along with Tizzy Swirl in this short new year song for kids for toddlers and preschoolers.\n\nWhat children learn\nIt's fireworks! Look at all the pretty colors!\n\nMove along\nSparkle with your fingers!\n\nLyrics\nSparkle, sparkle, party time!\nHappy, happy new year!\nFive, four, three, two, one!\nHappy new year, everyone!\nClap and cheer, and jump up high!\nSwirl, Tizzy, swirl!\n\nThis is a little piece of our full video \"New Year Countdown for Kids 🎉 5, 4, 3, 2, 1!\", on the Tizzy Swirl channel.\n\nMade for children about ages 2 to 5, at home or at preschool. Original characters, song and animation.\n\n#Shorts #KidsSongs #ToddlerLearning",
-  "tags": [
-   "new year song for kids",
-   "kids songs",
-   "toddler songs",
-   "guessing game for kids",
-   "Tizzy Swirl"
-  ],
-  "full": "ep43",
-  "short": 2,
-  "doc": "short43",
-  "release": "2027-01-01",
-  "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/short-43-fireworks-v2.mp4",
-  "thumb": null,
-  "user_ok": true,
-  "approved": false,
-  "early": "-6PPVJnmjKs"
- },
- {
   "n": 3,
   "title": "Counting Song for Toddlers 🔢 Learn Numbers 1 to 5 | Tizzy Swirl Kids Songs Ep. 5",
   "file": "episode-03-counting",
@@ -574,7 +573,7 @@
   "release": "2027-01-07",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/rhyme-baa-baa-black-sheep-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/rhyme-baa-baa-black-sheep-thumbnail.jpg?v=2",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -657,7 +656,7 @@
    "guessing game for kids",
    "Tizzy Swirl"
   ],
-  "full": "ep04",
+  "full": "ep04b",
   "short": 3,
   "doc": "short04",
   "release": "2027-01-10",
@@ -686,7 +685,7 @@
   "release": "2027-01-11",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/rhyme-five-little-cupcakes-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/rhyme-five-little-cupcakes-thumbnail.jpg?v=2",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
