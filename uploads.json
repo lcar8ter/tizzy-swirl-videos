@@ -480,7 +480,7 @@
   "release": "2027-01-03",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/rhyme-old-macdonald-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/rhyme-old-macdonald-thumbnail.jpg?v=2",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -641,7 +641,7 @@
   "release": "2027-01-10",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/rhyme-hickory-dickory-dock-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/rhyme-hickory-dickory-dock-thumbnail.jpg?v=2",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
