@@ -913,7 +913,7 @@
   "release": "2027-01-20",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/story-under-the-sea-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/story-under-the-sea-thumbnail.jpg?v=2",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -956,7 +956,7 @@
   "release": "2027-01-21",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/short-story-684-v2.mp4",
   "thumb": null,
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -1050,7 +1050,7 @@
   "release": "2027-01-24",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/story-car-ride-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/story-car-ride-thumbnail.jpg?v=2",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
