@@ -756,7 +756,7 @@
   "release": "2027-01-15",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/story-the-big-parade-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/story-the-big-parade-thumbnail.jpg?v=2",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -801,7 +801,7 @@
   "release": "2027-01-16",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/short-story-681-v2.mp4",
   "thumb": null,
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -845,7 +845,7 @@
   "release": "2027-01-18",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/story-dancing-cupcakes-v2.mp4",
   "thumb": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/story-dancing-cupcakes-thumbnail.jpg?v=2",
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
@@ -890,7 +890,7 @@
   "release": "2027-01-19",
   "video": "https://raw.githubusercontent.com/lcar8ter/tizzy-swirl-videos/main/short-story-682-v2.mp4",
   "thumb": null,
-  "user_ok": false,
+  "user_ok": true,
   "approved": false
  },
  {
